@@ -18,7 +18,7 @@ gem "tailwindcss-rails"
 # ViewComponent for reusable UI components
 gem "view_component"
 # Rails i18n locale data (Danish, etc.)
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Rate-limits the public QR scan path
 gem "rack-attack"
